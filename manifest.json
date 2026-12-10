@@ -1,0 +1,10 @@
+{
+  "name": "My Planner",
+  "short_name": "Planner",
+  "description": "A simple personal timetable and task manager",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "icons": []
+}

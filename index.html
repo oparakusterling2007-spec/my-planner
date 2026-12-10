@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172554">
+<title>My Planner</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><p class="eyebrow">YOUR DAY, YOUR PLAN</p><h1>My Planner</h1></div>
+  <button id="notifyBtn" class="secondary">Enable reminders</button>
+</header>
+<main>
+  <section class="summary">
+    <div><span id="progressCount" class="big">0 / 0</span><p>Tasks completed today</p></div>
+    <div class="progress"><div id="progressBar"></div></div>
+  </section>
+
+  <nav class="tabs" aria-label="Task views">
+    <button class="tab active" data-view="today">Today</button>
+    <button class="tab" data-view="upcoming">Upcoming</button>
+    <button class="tab" data-view="all">All tasks</button>
+  </nav>
+
+  <section class="panel">
+    <div class="section-heading"><h2 id="listHeading">Today's timetable</h2><input id="dateFilter" type="date" aria-label="Choose date"></div>
+    <div id="taskList" class="task-list"></div>
+    <p id="emptyState" class="empty" hidden>No tasks here yet. Add one below.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Add a task</h2>
+    <form id="taskForm">
+      <label>Task name<input id="taskName" required maxlength="100" placeholder="e.g. Study mathematics"></label>
+      <div class="form-row">
+        <label>Date<input id="taskDate" type="date" required></label>
+        <label>Time<input id="taskTime" type="time" required></label>
+      </div>
+      <div class="form-row">
+        <label>Priority<select id="taskPriority"><option>Medium</option><option>High</option><option>Low</option></select></label>
+        <label>Remind me<select id="remind"><option value="0">At task time</option><option value="5">5 minutes before</option><option value="10">10 minutes before</option><option value="30">30 minutes before</option><option value="60">1 hour before</option></select></label>
+      </div>
+      <button class="primary" type="submit">＋ Add task</button>
+    </form>
+  </section>
+  <p class="note">Your tasks are saved on this device. Allow notifications and keep the app/browser available for reminders.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
